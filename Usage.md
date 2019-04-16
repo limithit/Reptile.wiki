@@ -33,7 +33,9 @@ disregarding PORT. If you really want to hide specific connections considering P
 
 All content between tags will be hidden:
 ```
-
+#<reptile> 
+content to hide 
+#</reptile>
 ```
 You can configure these tags in installation script.
 
